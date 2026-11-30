@@ -17,6 +17,9 @@ https://ucl.kjc.dk/softwaredev/2026/dfu/06-backup/
 https://ucl.kjc.dk/softwaredev/2026/dfu/07-redis/
 https://ucl.kjc.dk/softwaredev/2026/dfu/08-document-db/
 
+https://ucl.kjc.dk/softwaredev/2026/dfu/09-security-orm
+
+
 # Assignment stuff
 
 
